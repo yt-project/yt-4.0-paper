@@ -222,6 +222,15 @@ authors:
     email: alex.b.gurvich@gmail.com
     affiliations: []
     funders: []
+  -
+    github: yisuanwang
+    name: Junhao Chen
+    initials: JC
+    corresponding: false
+    email: junhao-c24@mails.tsinghua.edu.cn
+    affiliations:
+      - SIGS, Tsinghua University
+    funders: []
 ### BEGIN INCLUSION FROM FORM
   - affiliations:
       - 'Department of Astronomy, University of Florida, 211 Bryant Space Sciences Center, Gainesville, FL 32611 USA'
